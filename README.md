@@ -83,7 +83,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/✦_Star_Wars-0d0207?style=for-the-badge" alt="Star Wars" />
   <img src="https://img.shields.io/badge/💍_El_Señor_de_los_Anillos-0d0207?style=for-the-badge" alt="El Señor de los Anillos" />
-  <img src="https://img.shields.io/badge/🏔️_El_Hobbit-0d0207?style=for-the-badge" alt="El Hobbit" />
   <img src="https://img.shields.io/badge/⚡_Harry_Potter-0d0207?style=for-the-badge" alt="Harry Potter" />
   <img src="https://img.shields.io/badge/🍀_Black_Clover-0d0207?style=for-the-badge" alt="Black Clover" />
   <img src="https://img.shields.io/badge/🌃_Cyberpunk-0d0207?style=for-the-badge" alt="Cyberpunk" />
